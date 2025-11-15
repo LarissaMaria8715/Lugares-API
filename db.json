@@ -1,0 +1,22 @@
+{
+  "parques_arapiraca": [
+    {
+      "nome": "Parque Ceci Cunha",
+      "endereco": "Parque Municipal Ceci Cunha, Arapiraca, AL, Brasil",
+      "descricao": "Área para lazer, ciclovias, lago e parquinho",
+      "imagem": "url_para_imagem_parque_ceci_cunha"
+    },
+    {
+      "nome": "Bosque das Arapiracas",
+      "endereco": "Bosque das Arapiracas, Arapiraca, AL, Brasil",
+      "descricao": "Área verde com ciclovia, fonte iluminada e espaço de descanso",
+      "imagem": "url_para_imagem_bosque_arapiracas"
+    },
+    {
+      "nome": "Área Verde Dom Constantino Lüers",
+      "endereco": "Rua …, Arapiraca, AL, Brasil",
+      "descricao": "900 metros de área verde com parques para crianças",
+      "imagem": "url_para_imagem_area_verde"
+    }
+  ]
+}
