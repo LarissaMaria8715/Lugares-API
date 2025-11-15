@@ -1,28 +1,19 @@
 {
   "parques": [
     {
-      "nome": "Bosque das Arapiracas",
-      "endereco": "Av. Ceci Cunha, Arapiraca - AL",
-      "latitude": -9.754907,
-      "longitude": -36.661681
-    },
-    {
+      "id": 1,
       "nome": "Parque Ceci Cunha",
-      "endereco": "Centro, Arapiraca - AL",
-      "latitude": -9.754430,
-      "longitude": -36.661170
+      "endereco": "Parque Ceci Cunha, Arapiraca - AL"
     },
     {
-      "nome": "Parque do Futuro",
-      "endereco": "Brisa do Lago, Arapiraca - AL",
-      "latitude": -9.761114,
-      "longitude": -36.628991
+      "id": 2,
+      "nome": "Bosque das Arapiracas",
+      "endereco": "Bosque das Arapiracas, Arapiraca - AL"
     },
     {
-      "nome": "Parque Municipal São José",
-      "endereco": "São José, Arapiraca - AL",
-      "latitude": -9.773812,
-      "longitude": -36.664512
+      "id": 3,
+      "nome": "Parque Municipal",
+      "endereco": "Arapiraca - AL"
     }
   ]
 }
