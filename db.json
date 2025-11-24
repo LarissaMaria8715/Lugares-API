@@ -15,5 +15,29 @@
       "nome": "Parque Municipal",
       "endereco": "Arapiraca - AL"
     }
+  ],
+
+  "restaurantes": [
+    {
+      "id": 1,
+      "nome": "Restaurante Sabor da Casa",
+      "endereco": "Rua São Paulo, 120 - Arapiraca, AL",
+      "tipo": "Comida Caseira",
+      "telefone": "(82) 99999-1111"
+    },
+    {
+      "id": 2,
+      "nome": "Pizzaria Fornalha",
+      "endereco": "Av. Ceci Cunha, Arapiraca - AL",
+      "tipo": "Pizza",
+      "telefone": "(82) 98888-2222"
+    },
+    {
+      "id": 3,
+      "nome": "Burguer Central",
+      "endereco": "Centro, Arapiraca - AL",
+      "tipo": "Hamburgueria",
+      "telefone": "(82) 97777-3333"
+    }
   ]
 }
