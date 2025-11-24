@@ -40,4 +40,19 @@
       "telefone": "(82) 97777-3333"
     }
   ]
+}{
+  "hospitais": [
+    {
+      "id": 1,
+      "nome": "Hospital Esperança",
+      "telefone": "(73) 99123-4567",
+      "endereco": "Av. Principal, 100 - Cidade Nova"
+    },
+    {
+      "id": 2,
+      "nome": "Clínica São Lucas",
+      "telefone": "(73) 99999-0000",
+      "endereco": "Rua Saúde, 89 - Centro"
+    }
+  ]
 }
