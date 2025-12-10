@@ -2,33 +2,266 @@
   "parques": [
     {
       "id": 1,
-      "nome": "Parque Ceci Cunha",
-      "endereco": "Parque Ceci Cunha, Arapiraca - AL"
+      "nome": "Parque Nacional da Tijuca",
+      "endereco": "Tijuca, Rio de Janeiro - RJ",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/85/Tijuca_Forest_RJ.JPG"
     },
     {
       "id": 2,
-      "nome": "Bosque das Arapiracas",
-      "endereco": "Bosque das Arapiracas, Arapiraca - AL"
+      "nome": "Parque Ibirapuera",
+      "endereco": "Av. Pedro Álvares Cabral, São Paulo - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/16/Ibirapuera_Park.jpg"
     },
     {
       "id": 3,
-      "nome": "Parque Municipal",
-      "endereco": "Arapiraca - AL"
+      "nome": "Parque Nacional do Iguaçu",
+      "endereco": "Foz do Iguaçu - PR",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Iguazu_Falls.jpg"
+    },
+    {
+      "id": 4,
+      "nome": "Parque Farroupilha (Redenção)",
+      "endereco": "Porto Alegre - RS",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/21/Redencao_Park.jpg"
+    },
+    {
+      "id": 5,
+      "nome": "Parque do Flamengo",
+      "endereco": "Rio de Janeiro - RJ",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Flamengo_Park.jpg"
+    },
+    {
+      "id": 6,
+      "nome": "Parque da Cidade",
+      "endereco": "Brasília - DF",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/63/Parque_da_Cidade_Brasilia.jpg"
+    },
+    {
+      "id": 7,
+      "nome": "Parque das Mangabeiras",
+      "endereco": "Belo Horizonte - MG",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Mangabeiras_Park.jpg"
+    },
+    {
+      "id": 8,
+      "nome": "Parque Ecológico do Tietê",
+      "endereco": "São Paulo - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Tiete_Ecological_Park.jpg"
+    },
+    {
+      "id": 9,
+      "nome": "Parque Lage",
+      "endereco": "Rio de Janeiro - RJ",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/36/Parque_Lage.jpg"
+    },
+    {
+      "id": 10,
+      "nome": "Parque da Independência",
+      "endereco": "São Paulo - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Parque_da_Independencia.jpg"
+    },
+    {
+      "id": 11,
+      "nome": "Parque Nacional da Chapada Diamantina",
+      "endereco": "Lençóis - BA",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/18/Chapada_Diamantina.jpg"
+    },
+    {
+      "id": 12,
+      "nome": "Parque Nacional da Serra da Capivara",
+      "endereco": "São Raimundo Nonato - PI",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Serra_da_Capivara.jpg"
+    },
+    {
+      "id": 13,
+      "nome": "Parque Nacional dos Lençóis Maranhenses",
+      "endereco": "Barreirinhas - MA",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/36/Len%C3%A7%C3%B3is_Maranhenses.jpg"
+    },
+    {
+      "id": 14,
+      "nome": "Parque Nacional do Pantanal Matogrossense",
+      "endereco": "Cáceres - MT",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/78/Pantanal.jpg"
+    },
+    {
+      "id": 15,
+      "nome": "Parque das Dunas",
+      "endereco": "Natal - RN",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/56/Parque_das_Dunas_Natal.jpg"
+    },
+    {
+      "id": 16,
+      "nome": "Parque da Cidade de Joinville",
+      "endereco": "Joinville - SC",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Joinville_City_Park.jpg"
+    },
+    {
+      "id": 17,
+      "nome": "Parque Ambiental do Cocó",
+      "endereco": "Fortaleza - CE",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Parque_do_Coc%C3%B3.jpg"
+    },
+    {
+      "id": 18,
+      "nome": "Parque do Povo",
+      "endereco": "Campina Grande - PB",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/28/Parque_do_Povo.jpg"
+    },
+    {
+      "id": 19,
+      "nome": "Parque da Cidade de Recife",
+      "endereco": "Recife - PE",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/90/Parque_da_Cidade_Recife.jpg"
+    },
+    {
+      "id": 20,
+      "nome": "Parque Farol do Saber",
+      "endereco": "Santos - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Parque_Farol_do_Saber.jpg"
     }
   ],
 
   "hospitais": [
     {
       "id": 1,
-      "nome": "Hospital Esperança",
-      "telefone": "(73) 99123-4567",
-      "endereco": "Av. Principal, 100 - Cidade Nova"
+      "nome": "Hospital das Clínicas",
+      "telefone": "(11) 2661-0000",
+      "endereco": "Av. Dr. Enéas Carvalho de Aguiar, 255 - São Paulo - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Hospital_das_Cl%C3%ADnicas_SP.jpg"
     },
     {
       "id": 2,
-      "nome": "Clínica São Lucas",
-      "telefone": "(73) 99999-0000",
-      "endereco": "Rua Saúde, 89 - Centro"
+      "nome": "Hospital Israelita Albert Einstein",
+      "telefone": "(11) 2151-1234",
+      "endereco": "Av. Albert Einstein, 627 - São Paulo - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/49/Hospital_Albert_Einstein.jpg"
+    },
+    {
+      "id": 3,
+      "nome": "Hospital Sírio-Libanês",
+      "telefone": "(11) 3394-0000",
+      "endereco": "Rua Dona Adma Jafet, 91 - São Paulo - SP",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Hospital_S%C3%ADrio_Liban%C3%AAs.jpg"
+    },
+    {
+      "id": 4,
+      "nome": "Hospital de Base do DF",
+      "telefone": "(61) 3315-2000",
+      "endereco": "SBS Quadra 01, Brasília - DF",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Hospital_de_Base_DF.jpg"
+    },
+    {
+      "id": 5,
+      "nome": "Hospital Santa Casa de Misericórdia",
+      "telefone": "(71) 2101-1000",
+      "endereco": "Av. Sete de Setembro, 1234 - Salvador - BA",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Santa_Casa_Salvador.jpg"
+    },
+    {
+      "id": 6,
+      "nome": "Hospital Geral de Fortaleza",
+      "telefone": "(85) 3101-9000",
+      "endereco": "Av. Washington Soares, 3000 - Fortaleza - CE",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Hospital_Geral_Fortaleza.jpg"
+    },
+    {
+      "id": 7,
+      "nome": "Hospital Regional de Joinville",
+      "telefone": "(47) 3431-5000",
+      "endereco": "Rua XV de Novembro, 500 - Joinville - SC",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/36/Hospital_Joinville.jpg"
+    },
+    {
+      "id": 8,
+      "nome": "Hospital Universitário de Londrina",
+      "telefone": "(43) 3371-9000",
+      "endereco": "Av. Robert Koch, 60 - Londrina - PR",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Hospital_Londrina.jpg"
+    },
+    {
+      "id": 9,
+      "nome": "Hospital Universitário de Maringá",
+      "telefone": "(44) 3011-8000",
+      "endereco": "Av. Colombo, 579 - Maringá - PR",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Hospital_Maringa.jpg"
+    },
+    {
+      "id": 10,
+      "nome": "Hospital de Clínicas de Porto Alegre",
+      "telefone": "(51) 3359-8000",
+      "endereco": "Porto Alegre - RS",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Hospital_Clinicas_POA.jpg"
+    },
+    {
+      "id": 11,
+      "nome": "Hospital do Coração",
+      "telefone": "(61) 3315-5000",
+      "endereco": "Brasília - DF",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hospital_do_Coracao_Brasilia.jpg"
+    },
+    {
+      "id": 12,
+      "nome": "Hospital Universitário de Brasília",
+      "telefone": "(61) 3307-2000",
+      "endereco": "Campus Universitário - Brasília - DF",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hospital_Universitario_Brasilia.jpg"
+    },
+    {
+      "id": 13,
+      "nome": "Hospital Universitário de Recife",
+      "telefone": "(81) 2121-5000",
+      "endereco": "Recife - PE",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hospital_Recife.jpg"
+    },
+    {
+      "id": 14,
+      "nome": "Hospital Regional de Aracaju",
+      "telefone": "(79) 3212-4000",
+      "endereco": "Aracaju - SE",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Hospital_Aracaju.jpg"
+    },
+    {
+      "id": 15,
+      "nome": "Hospital Universitário de Cuiabá",
+      "telefone": "(65) 3615-5000",
+      "endereco": "Cuiabá - MT",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hospital_Cuiaba.jpg"
+    },
+    {
+      "id": 16,
+      "nome": "Hospital Regional de Manaus",
+      "telefone": "(92) 2121-6000",
+      "endereco": "Manaus - AM",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Hospital_Manaus.jpg"
+    },
+    {
+      "id": 17,
+      "nome": "Hospital Regional de Belém",
+      "telefone": "(91) 2121-7000",
+      "endereco": "Belém - PA",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Hospital_Belem.jpg"
+    },
+    {
+      "id": 18,
+      "nome": "Hospital Universitário de Porto Velho",
+      "telefone": "(69) 3212-3000",
+      "endereco": "Porto Velho - RO",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Hospital_Porto_Velho.jpg"
+    },
+    {
+      "id": 19,
+      "nome": "Hospital Regional de Boa Vista",
+      "telefone": "(95) 2121-2000",
+      "endereco": "Boa Vista - RR",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/56/Hospital_Boa_Vista.jpg"
+    },
+    {
+      "id": 20,
+      "nome": "Hospital Universitário de Palmas",
+      "telefone": "(63) 3212-1000",
+      "endereco": "Palmas - TO",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Hospital_Palmas.jpg"
     }
   ]
 }
